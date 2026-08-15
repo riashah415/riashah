@@ -186,4 +186,98 @@ footer {
     padding: 25px;
 
     background-color: #FFFDF9;
+} 
+/* 📱 Mobile Friendly */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav div {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+
+    /* Sections */
+    section {
+        padding: 60px 20px;
+    }
+
+    section h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+
+    /* Home */
+    .home {
+        min-height: auto;
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .home h1 {
+        font-size: 42px;
+    }
+
+    .home h3 {
+        font-size: 18px;
+    }
+
+    .home img {
+        width: 280px;
+        height: 280px;
+    }
+
+
+    /* About */
+    .about-card {
+        padding: 25px;
+    }
+
+    .details {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+
+    /* Cards */
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+
+    /* Contact */
+    #contact a {
+        display: block;
+        margin: 15px auto;
+        width: fit-content;
+    }
+
+
+    /* Footer */
+    footer {
+        padding: 20px;
+    }
 }
